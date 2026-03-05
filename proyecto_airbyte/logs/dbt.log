@@ -1,0 +1,535 @@
+[0m15:41:00.364248 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019576A4CC20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019577B8BED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019577B8BB10>]}
+
+
+============================== 15:41:00.371664 | cf1bd2f2-b99c-4fcd-8524-5caedcc05536 ==============================
+[0m15:41:00.371664 [info ] [MainThread]: Running with dbt=1.11.6
+[0m15:41:00.373006 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\casa\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\casa\\dbt-env\\proyecto_airbyte\\logs'}
+[0m15:41:00.417783 [info ] [MainThread]: dbt version: 1.11.6
+[0m15:41:00.418711 [info ] [MainThread]: python version: 3.13.12
+[0m15:41:00.419519 [info ] [MainThread]: python path: C:\Users\casa\dbt-env\Scripts\python.exe
+[0m15:41:00.420342 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:41:00.636360 [info ] [MainThread]: Using profiles dir at C:\Users\casa\.dbt
+[0m15:41:00.637617 [info ] [MainThread]: Using profiles.yml file at C:\Users\casa\.dbt\profiles.yml
+[0m15:41:00.638659 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\casa\dbt-env\proyecto_airbyte\dbt_project.yml
+[0m15:41:00.651641 [info ] [MainThread]: adapter type: duckdb
+[0m15:41:00.652654 [info ] [MainThread]: adapter version: 1.10.1
+[0m15:41:00.843360 [info ] [MainThread]: Configuration:
+[0m15:41:00.844362 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:41:00.845095 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:41:00.845899 [info ] [MainThread]: Required dependencies:
+[0m15:41:00.846628 [debug] [MainThread]: Executing "git --help"
+[0m15:41:00.851662 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m15:41:00.852593 [info ] [MainThread]: Connection:
+[0m15:41:00.853295 [info ] [MainThread]:   database: dev
+[0m15:41:00.853953 [info ] [MainThread]:   schema: main
+[0m15:41:00.854603 [info ] [MainThread]:   path: dev.duckdb
+[0m15:41:00.855324 [info ] [MainThread]:   config_options: None
+[0m15:41:00.856081 [info ] [MainThread]:   extensions: None
+[0m15:41:00.856757 [info ] [MainThread]:   settings: {}
+[0m15:41:00.857579 [info ] [MainThread]:   external_root: .
+[0m15:41:00.858437 [info ] [MainThread]:   use_credential_provider: None
+[0m15:41:00.859113 [info ] [MainThread]:   attach: None
+[0m15:41:00.859821 [info ] [MainThread]:   filesystems: None
+[0m15:41:00.860803 [info ] [MainThread]:   remote: None
+[0m15:41:00.862385 [info ] [MainThread]:   plugins: None
+[0m15:41:00.863444 [info ] [MainThread]:   disable_transactions: False
+[0m15:41:00.864549 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m15:41:01.421681 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m15:41:01.737694 [debug] [MainThread]: Using duckdb connection "debug"
+[0m15:41:01.738249 [debug] [MainThread]: On debug: select 1 as id
+[0m15:41:01.738691 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:41:01.800624 [debug] [MainThread]: SQL status: OK in 0.062 seconds
+[0m15:41:01.802143 [debug] [MainThread]: On debug: Close
+[0m15:41:01.802699 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:41:01.803482 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:41:01.804416 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m15:41:01.806637 [debug] [MainThread]: Command `dbt debug` failed at 15:41:01.806280 after 1.88 seconds
+[0m15:41:01.807569 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m15:41:01.808222 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019578EEDE00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019578ED3E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019578BEF8A0>]}
+[0m15:41:01.808800 [debug] [MainThread]: Flushing usage events
+[0m15:41:03.718534 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:57:45.753658 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002800370CC20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028004853ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028004853B10>]}
+
+
+============================== 15:57:45.764345 | a619d309-b1a3-4377-8b57-0f5cc750367d ==============================
+[0m15:57:45.764345 [info ] [MainThread]: Running with dbt=1.11.6
+[0m15:57:45.765579 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\casa\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\casa\\dbt-env\\proyecto_airbyte\\logs'}
+[0m15:57:46.355132 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028003B85940>]}
+[0m15:57:46.429551 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002800592D8C0>]}
+[0m15:57:46.432680 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m15:57:46.708396 [debug] [MainThread]: checksum: ec27062d18352e9cfca161c166fcc73d2201661a23a3cf3c89196a27f32cfcb8, vars: {}, profile: , target: , version: 1.11.6
+[0m15:57:46.710016 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m15:57:46.710846 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280058DFB50>]}
+[0m15:57:48.410283 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028005DB37A0>]}
+[0m15:57:48.538122 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\casa\dbt-env\proyecto_airbyte\target\manifest.json
+[0m15:57:48.542043 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\casa\dbt-env\proyecto_airbyte\target\semantic_manifest.json
+[0m15:57:48.644758 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028005F3CD70>]}
+[0m15:57:48.645936 [info ] [MainThread]: Found 5 models, 4 data tests, 1 source, 474 macros
+[0m15:57:48.647748 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002800615E340>]}
+[0m15:57:48.654726 [info ] [MainThread]: 
+[0m15:57:48.657743 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:57:48.658464 [info ] [MainThread]: 
+[0m15:57:48.659742 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m15:57:48.674388 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_dev'
+[0m15:57:48.788989 [debug] [ThreadPool]: Using duckdb connection "list_dev"
+[0m15:57:48.789599 [debug] [ThreadPool]: On list_dev: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "connection_name": "list_dev"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"dev"'
+    
+  
+  
+[0m15:57:48.790283 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:57:48.918853 [debug] [ThreadPool]: SQL status: OK in 0.129 seconds
+[0m15:57:48.921732 [debug] [ThreadPool]: On list_dev: Close
+[0m15:57:48.922630 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_dev, now create_dev_main)
+[0m15:57:48.923507 [debug] [ThreadPool]: Creating schema "database: "dev"
+schema: "main"
+"
+[0m15:57:48.930482 [debug] [ThreadPool]: Using duckdb connection "create_dev_main"
+[0m15:57:48.930909 [debug] [ThreadPool]: On create_dev_main: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "connection_name": "create_dev_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='dev'
+        and type='sqlite'
+    
+  
+[0m15:57:48.931183 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:57:48.932657 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:57:48.934061 [debug] [ThreadPool]: Using duckdb connection "create_dev_main"
+[0m15:57:48.934442 [debug] [ThreadPool]: On create_dev_main: BEGIN
+[0m15:57:48.935486 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:57:48.935860 [debug] [ThreadPool]: Using duckdb connection "create_dev_main"
+[0m15:57:48.936120 [debug] [ThreadPool]: On create_dev_main: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "connection_name": "create_dev_main"} */
+
+    
+    
+        create schema if not exists "dev"."main"
+    
+[0m15:57:48.938916 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m15:57:48.939923 [debug] [ThreadPool]: On create_dev_main: COMMIT
+[0m15:57:48.940242 [debug] [ThreadPool]: Using duckdb connection "create_dev_main"
+[0m15:57:48.940506 [debug] [ThreadPool]: On create_dev_main: COMMIT
+[0m15:57:48.941142 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m15:57:48.941522 [debug] [ThreadPool]: On create_dev_main: Close
+[0m15:57:48.944301 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_dev_main'
+[0m15:57:48.950123 [debug] [ThreadPool]: Using duckdb connection "list_dev_main"
+[0m15:57:48.951348 [debug] [ThreadPool]: On list_dev_main: BEGIN
+[0m15:57:48.951762 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:57:48.952449 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:57:48.952809 [debug] [ThreadPool]: Using duckdb connection "list_dev_main"
+[0m15:57:48.953178 [debug] [ThreadPool]: On list_dev_main: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "connection_name": "list_dev_main"} */
+select
+      'dev' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'dev'
+  
+[0m15:57:49.006962 [debug] [ThreadPool]: SQL status: OK in 0.053 seconds
+[0m15:57:49.008796 [debug] [ThreadPool]: On list_dev_main: ROLLBACK
+[0m15:57:49.017500 [debug] [ThreadPool]: Failed to rollback 'list_dev_main'
+[0m15:57:49.017964 [debug] [ThreadPool]: On list_dev_main: Close
+[0m15:57:49.019521 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280061E1E50>]}
+[0m15:57:49.020155 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:57:49.020544 [debug] [MainThread]: On master: BEGIN
+[0m15:57:49.021033 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:57:49.022157 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:57:49.022764 [debug] [MainThread]: On master: COMMIT
+[0m15:57:49.023376 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:57:49.023764 [debug] [MainThread]: On master: COMMIT
+[0m15:57:49.024523 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m15:57:49.024973 [debug] [MainThread]: On master: Close
+[0m15:57:49.044033 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.my_first_dbt_model
+[0m15:57:49.044687 [info ] [Thread-1 (]: 1 of 5 START sql table model main.my_first_dbt_model ........................... [RUN]
+[0m15:57:49.045728 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.proyecto_airbyte.my_first_dbt_model'
+[0m15:57:49.046374 [debug] [Thread-1 (]: Began compiling node model.proyecto_airbyte.my_first_dbt_model
+[0m15:57:49.056541 [debug] [Thread-1 (]: Writing injected SQL for node "model.proyecto_airbyte.my_first_dbt_model"
+[0m15:57:49.059259 [debug] [Thread-1 (]: Began executing node model.proyecto_airbyte.my_first_dbt_model
+[0m15:57:49.103075 [debug] [Thread-1 (]: Writing runtime sql for node "model.proyecto_airbyte.my_first_dbt_model"
+[0m15:57:49.105348 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_first_dbt_model"
+[0m15:57:49.105860 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_first_dbt_model: BEGIN
+[0m15:57:49.106251 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m15:57:49.107364 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:57:49.107798 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_first_dbt_model"
+[0m15:57:49.108170 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "node_id": "model.proyecto_airbyte.my_first_dbt_model"} */
+
+  
+    
+    
+
+    create  table
+      "dev"."main"."my_first_dbt_model__dbt_tmp"
+  
+    as (
+      /*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+with source_data as (
+
+    select 1 as id
+    union all
+    select null as id
+
+)
+
+select *
+from source_data
+
+/*
+    Uncomment the line below to remove records with null `id` values
+*/
+
+-- where id is not null
+    );
+  
+  
+[0m15:57:49.118945 [debug] [Thread-1 (]: SQL status: OK in 0.010 seconds
+[0m15:57:49.125726 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_first_dbt_model"
+[0m15:57:49.126217 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "node_id": "model.proyecto_airbyte.my_first_dbt_model"} */
+alter table "dev"."main"."my_first_dbt_model__dbt_tmp" rename to "my_first_dbt_model"
+[0m15:57:49.129555 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:57:49.144496 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_first_dbt_model: COMMIT
+[0m15:57:49.145343 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_first_dbt_model"
+[0m15:57:49.145749 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_first_dbt_model: COMMIT
+[0m15:57:49.155240 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m15:57:49.161640 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_first_dbt_model"
+[0m15:57:49.162148 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "node_id": "model.proyecto_airbyte.my_first_dbt_model"} */
+
+      drop table if exists "dev"."main"."my_first_dbt_model__dbt_backup" cascade
+    
+[0m15:57:49.165033 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:57:49.168807 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_first_dbt_model: Close
+[0m15:57:49.176937 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280075F0050>]}
+[0m15:57:49.177757 [info ] [Thread-1 (]: 1 of 5 OK created sql table model main.my_first_dbt_model ...................... [[32mOK[0m in 0.12s]
+[0m15:57:49.179629 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.my_first_dbt_model
+[0m15:57:49.180409 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.stg_usuarios
+[0m15:57:49.181169 [info ] [Thread-1 (]: 2 of 5 START sql view model main.stg_usuarios .................................. [RUN]
+[0m15:57:49.182184 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.proyecto_airbyte.my_first_dbt_model, now model.proyecto_airbyte.stg_usuarios)
+[0m15:57:49.182680 [debug] [Thread-1 (]: Began compiling node model.proyecto_airbyte.stg_usuarios
+[0m15:57:49.185717 [debug] [Thread-1 (]: Writing injected SQL for node "model.proyecto_airbyte.stg_usuarios"
+[0m15:57:49.188008 [debug] [Thread-1 (]: Began executing node model.proyecto_airbyte.stg_usuarios
+[0m15:57:49.209866 [debug] [Thread-1 (]: Writing runtime sql for node "model.proyecto_airbyte.stg_usuarios"
+[0m15:57:49.211698 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.stg_usuarios"
+[0m15:57:49.212183 [debug] [Thread-1 (]: On model.proyecto_airbyte.stg_usuarios: BEGIN
+[0m15:57:49.212523 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:49.213558 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:57:49.214251 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.stg_usuarios"
+[0m15:57:49.214826 [debug] [Thread-1 (]: On model.proyecto_airbyte.stg_usuarios: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "node_id": "model.proyecto_airbyte.stg_usuarios"} */
+
+  
+  create view "dev"."main"."stg_usuarios__dbt_tmp" as (
+    SELECT *
+FROM "dev"."main"."usuarios"
+  );
+
+[0m15:57:49.234353 [debug] [Thread-1 (]: DuckDB adapter: duckdb error: Catalog Error: Table with name usuarios does not exist!
+Did you mean "my_first_dbt_model"?
+
+LINE 6: FROM "dev"."main"."usuarios"
+             ^
+[0m15:57:49.234865 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "node_id": "model.proyecto_airbyte.stg_usuarios"} */
+
+  
+  create view "dev"."main"."stg_usuarios__dbt_tmp" as (
+    SELECT *
+FROM "dev"."main"."usuarios"
+  );
+
+[0m15:57:49.235215 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m15:57:49.235533 [debug] [Thread-1 (]: On model.proyecto_airbyte.stg_usuarios: ROLLBACK
+[0m15:57:49.253529 [debug] [Thread-1 (]: Failed to rollback 'model.proyecto_airbyte.stg_usuarios'
+[0m15:57:49.254462 [debug] [Thread-1 (]: On model.proyecto_airbyte.stg_usuarios: Close
+[0m15:57:49.308804 [debug] [Thread-1 (]: Runtime Error in model stg_usuarios (models\staging\stg_usuarios.sql)
+  Catalog Error: Table with name usuarios does not exist!
+  Did you mean "my_first_dbt_model"?
+  
+  LINE 6: FROM "dev"."main"."usuarios"
+               ^
+[0m15:57:49.309403 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002800612CEB0>]}
+[0m15:57:49.310046 [error] [Thread-1 (]: 2 of 5 ERROR creating sql view model main.stg_usuarios ......................... [[31mERROR[0m in 0.13s]
+[0m15:57:49.310837 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.stg_usuarios
+[0m15:57:49.311380 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.my_second_dbt_model
+[0m15:57:49.312156 [debug] [Thread-4 (]: Marking all children of 'model.proyecto_airbyte.stg_usuarios' to be skipped because of status 'error'.  Reason: Runtime Error in model stg_usuarios (models\staging\stg_usuarios.sql)
+  Catalog Error: Table with name usuarios does not exist!
+  Did you mean "my_first_dbt_model"?
+  
+  LINE 6: FROM "dev"."main"."usuarios"
+               ^.
+[0m15:57:49.312990 [info ] [Thread-1 (]: 3 of 5 START sql view model main.my_second_dbt_model ........................... [RUN]
+[0m15:57:49.315474 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.proyecto_airbyte.stg_usuarios, now model.proyecto_airbyte.my_second_dbt_model)
+[0m15:57:49.315917 [debug] [Thread-1 (]: Began compiling node model.proyecto_airbyte.my_second_dbt_model
+[0m15:57:49.318519 [debug] [Thread-1 (]: Writing injected SQL for node "model.proyecto_airbyte.my_second_dbt_model"
+[0m15:57:49.320470 [debug] [Thread-1 (]: Began executing node model.proyecto_airbyte.my_second_dbt_model
+[0m15:57:49.325643 [debug] [Thread-1 (]: Writing runtime sql for node "model.proyecto_airbyte.my_second_dbt_model"
+[0m15:57:49.327256 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_second_dbt_model"
+[0m15:57:49.327765 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_second_dbt_model: BEGIN
+[0m15:57:49.328347 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:49.329532 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:57:49.330177 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_second_dbt_model"
+[0m15:57:49.330613 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_second_dbt_model: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "node_id": "model.proyecto_airbyte.my_second_dbt_model"} */
+
+  
+  create view "dev"."main"."my_second_dbt_model__dbt_tmp" as (
+    -- Use the `ref` function to select from other models
+
+select *
+from "dev"."main"."my_first_dbt_model"
+where id = 1
+  );
+
+[0m15:57:49.332806 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:57:49.336350 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_second_dbt_model"
+[0m15:57:49.336852 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_second_dbt_model: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "node_id": "model.proyecto_airbyte.my_second_dbt_model"} */
+alter view "dev"."main"."my_second_dbt_model__dbt_tmp" rename to "my_second_dbt_model"
+[0m15:57:49.338120 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:57:49.339536 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_second_dbt_model: COMMIT
+[0m15:57:49.339960 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_second_dbt_model"
+[0m15:57:49.340287 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_second_dbt_model: COMMIT
+[0m15:57:49.342419 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:57:49.344759 [debug] [Thread-1 (]: Using duckdb connection "model.proyecto_airbyte.my_second_dbt_model"
+[0m15:57:49.345269 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_second_dbt_model: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "node_id": "model.proyecto_airbyte.my_second_dbt_model"} */
+
+      drop view if exists "dev"."main"."my_second_dbt_model__dbt_backup" cascade
+    
+[0m15:57:49.346279 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:57:49.348406 [debug] [Thread-1 (]: On model.proyecto_airbyte.my_second_dbt_model: Close
+[0m15:57:49.349049 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a619d309-b1a3-4377-8b57-0f5cc750367d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280076471D0>]}
+[0m15:57:49.349674 [info ] [Thread-1 (]: 3 of 5 OK created sql view model main.my_second_dbt_model ...................... [[32mOK[0m in 0.03s]
+[0m15:57:49.350668 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.my_second_dbt_model
+[0m15:57:49.351260 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.int_usuarios
+[0m15:57:49.351866 [info ] [Thread-1 (]: 4 of 5 SKIP relation main.int_usuarios ......................................... [[33mSKIP[0m]
+[0m15:57:49.352778 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.int_usuarios
+[0m15:57:49.353560 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.obt_usuarios
+[0m15:57:49.354402 [info ] [Thread-1 (]: 5 of 5 SKIP relation main.obt_usuarios ......................................... [[33mSKIP[0m]
+[0m15:57:49.355289 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.obt_usuarios
+[0m15:57:49.357586 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:57:49.358015 [debug] [MainThread]: On master: BEGIN
+[0m15:57:49.358315 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:57:49.358973 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:57:49.359295 [debug] [MainThread]: On master: COMMIT
+[0m15:57:49.359556 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:57:49.359816 [debug] [MainThread]: On master: COMMIT
+[0m15:57:49.360420 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m15:57:49.360769 [debug] [MainThread]: On master: Close
+[0m15:57:49.361185 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:57:49.361512 [debug] [MainThread]: Connection 'create_dev_main' was properly closed.
+[0m15:57:49.361854 [debug] [MainThread]: Connection 'list_dev_main' was properly closed.
+[0m15:57:49.362230 [debug] [MainThread]: Connection 'model.proyecto_airbyte.my_second_dbt_model' was properly closed.
+[0m15:57:49.362716 [info ] [MainThread]: 
+[0m15:57:49.363333 [info ] [MainThread]: Finished running 2 table models, 3 view models in 0 hours 0 minutes and 0.70 seconds (0.70s).
+[0m15:57:49.365036 [debug] [MainThread]: Command end result
+[0m15:57:49.387904 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\casa\dbt-env\proyecto_airbyte\target\manifest.json
+[0m15:57:49.390450 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\casa\dbt-env\proyecto_airbyte\target\semantic_manifest.json
+[0m15:57:49.400841 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\casa\dbt-env\proyecto_airbyte\target\run_results.json
+[0m15:57:49.401248 [info ] [MainThread]: 
+[0m15:57:49.402068 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m15:57:49.402918 [info ] [MainThread]: 
+[0m15:57:49.403901 [error] [MainThread]: [31mFailure in model stg_usuarios (models\staging\stg_usuarios.sql)[0m
+[0m15:57:49.404780 [error] [MainThread]:   Runtime Error in model stg_usuarios (models\staging\stg_usuarios.sql)
+  Catalog Error: Table with name usuarios does not exist!
+  Did you mean "my_first_dbt_model"?
+  
+  LINE 6: FROM "dev"."main"."usuarios"
+               ^
+[0m15:57:49.405336 [info ] [MainThread]: 
+[0m15:57:49.405936 [info ] [MainThread]:   compiled code at target\compiled\proyecto_airbyte\models\staging\stg_usuarios.sql
+[0m15:57:49.406705 [info ] [MainThread]: 
+[0m15:57:49.407220 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=1 SKIP=2 NO-OP=0 TOTAL=5
+[0m15:57:49.408155 [debug] [MainThread]: Command `dbt run` failed at 15:57:49.408015 after 3.97 seconds
+[0m15:57:49.408534 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002800484FC40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002807F86C670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028007626FF0>]}
+[0m15:57:49.408877 [debug] [MainThread]: Flushing usage events
+[0m15:57:50.613973 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:58:29.523735 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A25FCC20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A373BED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A373BB10>]}
+
+
+============================== 15:58:29.528182 | e2086d0a-5a62-4c0b-beed-352296d4488d ==============================
+[0m15:58:29.528182 [info ] [MainThread]: Running with dbt=1.11.6
+[0m15:58:29.529235 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\casa\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt docs generate', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\casa\\dbt-env\\proyecto_airbyte\\logs'}
+[0m15:58:29.806921 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e2086d0a-5a62-4c0b-beed-352296d4488d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A2A75940>]}
+[0m15:58:29.878715 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e2086d0a-5a62-4c0b-beed-352296d4488d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A48198C0>]}
+[0m15:58:29.881165 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m15:58:30.116546 [debug] [MainThread]: checksum: ec27062d18352e9cfca161c166fcc73d2201661a23a3cf3c89196a27f32cfcb8, vars: {}, profile: , target: , version: 1.11.6
+[0m15:58:30.307991 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:58:30.308416 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:58:30.308660 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:58:30.382328 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e2086d0a-5a62-4c0b-beed-352296d4488d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A47D3B50>]}
+[0m15:58:30.418882 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e2086d0a-5a62-4c0b-beed-352296d4488d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A4D68D70>]}
+[0m15:58:30.419388 [info ] [MainThread]: Found 5 models, 4 data tests, 1 source, 474 macros
+[0m15:58:30.420016 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e2086d0a-5a62-4c0b-beed-352296d4488d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A47D5D30>]}
+[0m15:58:30.422613 [info ] [MainThread]: 
+[0m15:58:30.423607 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:58:30.424519 [info ] [MainThread]: 
+[0m15:58:30.425431 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m15:58:30.434176 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_dev_main'
+[0m15:58:30.521717 [debug] [ThreadPool]: Using duckdb connection "list_dev_main"
+[0m15:58:30.522123 [debug] [ThreadPool]: On list_dev_main: BEGIN
+[0m15:58:30.522390 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:58:30.566704 [debug] [ThreadPool]: SQL status: OK in 0.044 seconds
+[0m15:58:30.567216 [debug] [ThreadPool]: Using duckdb connection "list_dev_main"
+[0m15:58:30.567547 [debug] [ThreadPool]: On list_dev_main: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "connection_name": "list_dev_main"} */
+select
+      'dev' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'dev'
+  
+[0m15:58:30.588349 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m15:58:30.590633 [debug] [ThreadPool]: On list_dev_main: ROLLBACK
+[0m15:58:30.591894 [debug] [ThreadPool]: Failed to rollback 'list_dev_main'
+[0m15:58:30.592283 [debug] [ThreadPool]: On list_dev_main: Close
+[0m15:58:30.593761 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e2086d0a-5a62-4c0b-beed-352296d4488d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A4F79640>]}
+[0m15:58:30.598171 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.my_first_dbt_model
+[0m15:58:30.598771 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.proyecto_airbyte.my_first_dbt_model'
+[0m15:58:30.599162 [debug] [Thread-1 (]: Began compiling node model.proyecto_airbyte.my_first_dbt_model
+[0m15:58:30.606214 [debug] [Thread-1 (]: Writing injected SQL for node "model.proyecto_airbyte.my_first_dbt_model"
+[0m15:58:30.607405 [debug] [Thread-1 (]: Began executing node model.proyecto_airbyte.my_first_dbt_model
+[0m15:58:30.608152 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.my_first_dbt_model
+[0m15:58:30.608525 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.stg_usuarios
+[0m15:58:30.608878 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.proyecto_airbyte.my_first_dbt_model, now model.proyecto_airbyte.stg_usuarios)
+[0m15:58:30.609224 [debug] [Thread-1 (]: Began compiling node model.proyecto_airbyte.stg_usuarios
+[0m15:58:30.612521 [debug] [Thread-1 (]: Writing injected SQL for node "model.proyecto_airbyte.stg_usuarios"
+[0m15:58:30.613619 [debug] [Thread-1 (]: Began executing node model.proyecto_airbyte.stg_usuarios
+[0m15:58:30.614368 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.stg_usuarios
+[0m15:58:30.614736 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.my_second_dbt_model
+[0m15:58:30.615449 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.proyecto_airbyte.stg_usuarios, now model.proyecto_airbyte.my_second_dbt_model)
+[0m15:58:30.616008 [debug] [Thread-1 (]: Began compiling node model.proyecto_airbyte.my_second_dbt_model
+[0m15:58:30.619089 [debug] [Thread-1 (]: Writing injected SQL for node "model.proyecto_airbyte.my_second_dbt_model"
+[0m15:58:30.620253 [debug] [Thread-1 (]: Began executing node model.proyecto_airbyte.my_second_dbt_model
+[0m15:58:30.620998 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.my_second_dbt_model
+[0m15:58:30.621490 [debug] [Thread-1 (]: Began running node test.proyecto_airbyte.not_null_my_first_dbt_model_id.5fb22c2710
+[0m15:58:30.622167 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.proyecto_airbyte.my_second_dbt_model, now test.proyecto_airbyte.not_null_my_first_dbt_model_id.5fb22c2710)
+[0m15:58:30.622584 [debug] [Thread-1 (]: Began compiling node test.proyecto_airbyte.not_null_my_first_dbt_model_id.5fb22c2710
+[0m15:58:30.634460 [debug] [Thread-1 (]: Writing injected SQL for node "test.proyecto_airbyte.not_null_my_first_dbt_model_id.5fb22c2710"
+[0m15:58:30.635983 [debug] [Thread-1 (]: Began executing node test.proyecto_airbyte.not_null_my_first_dbt_model_id.5fb22c2710
+[0m15:58:30.636860 [debug] [Thread-1 (]: Finished running node test.proyecto_airbyte.not_null_my_first_dbt_model_id.5fb22c2710
+[0m15:58:30.637326 [debug] [Thread-1 (]: Began running node test.proyecto_airbyte.unique_my_first_dbt_model_id.16e066b321
+[0m15:58:30.637934 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.proyecto_airbyte.not_null_my_first_dbt_model_id.5fb22c2710, now test.proyecto_airbyte.unique_my_first_dbt_model_id.16e066b321)
+[0m15:58:30.638504 [debug] [Thread-1 (]: Began compiling node test.proyecto_airbyte.unique_my_first_dbt_model_id.16e066b321
+[0m15:58:30.645116 [debug] [Thread-1 (]: Writing injected SQL for node "test.proyecto_airbyte.unique_my_first_dbt_model_id.16e066b321"
+[0m15:58:30.646474 [debug] [Thread-1 (]: Began executing node test.proyecto_airbyte.unique_my_first_dbt_model_id.16e066b321
+[0m15:58:30.647262 [debug] [Thread-1 (]: Finished running node test.proyecto_airbyte.unique_my_first_dbt_model_id.16e066b321
+[0m15:58:30.647652 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.int_usuarios
+[0m15:58:30.648013 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.proyecto_airbyte.unique_my_first_dbt_model_id.16e066b321, now model.proyecto_airbyte.int_usuarios)
+[0m15:58:30.648343 [debug] [Thread-1 (]: Began compiling node model.proyecto_airbyte.int_usuarios
+[0m15:58:30.650702 [debug] [Thread-1 (]: Writing injected SQL for node "model.proyecto_airbyte.int_usuarios"
+[0m15:58:30.652179 [debug] [Thread-1 (]: Began executing node model.proyecto_airbyte.int_usuarios
+[0m15:58:30.653018 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.int_usuarios
+[0m15:58:30.653542 [debug] [Thread-1 (]: Began running node test.proyecto_airbyte.not_null_my_second_dbt_model_id.151b76d778
+[0m15:58:30.654266 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.proyecto_airbyte.int_usuarios, now test.proyecto_airbyte.not_null_my_second_dbt_model_id.151b76d778)
+[0m15:58:30.654756 [debug] [Thread-1 (]: Began compiling node test.proyecto_airbyte.not_null_my_second_dbt_model_id.151b76d778
+[0m15:58:30.659045 [debug] [Thread-1 (]: Writing injected SQL for node "test.proyecto_airbyte.not_null_my_second_dbt_model_id.151b76d778"
+[0m15:58:30.660743 [debug] [Thread-1 (]: Began executing node test.proyecto_airbyte.not_null_my_second_dbt_model_id.151b76d778
+[0m15:58:30.661523 [debug] [Thread-1 (]: Finished running node test.proyecto_airbyte.not_null_my_second_dbt_model_id.151b76d778
+[0m15:58:30.661934 [debug] [Thread-1 (]: Began running node test.proyecto_airbyte.unique_my_second_dbt_model_id.57a0f8c493
+[0m15:58:30.662536 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.proyecto_airbyte.not_null_my_second_dbt_model_id.151b76d778, now test.proyecto_airbyte.unique_my_second_dbt_model_id.57a0f8c493)
+[0m15:58:30.663222 [debug] [Thread-1 (]: Began compiling node test.proyecto_airbyte.unique_my_second_dbt_model_id.57a0f8c493
+[0m15:58:30.666870 [debug] [Thread-1 (]: Writing injected SQL for node "test.proyecto_airbyte.unique_my_second_dbt_model_id.57a0f8c493"
+[0m15:58:30.668039 [debug] [Thread-1 (]: Began executing node test.proyecto_airbyte.unique_my_second_dbt_model_id.57a0f8c493
+[0m15:58:30.668762 [debug] [Thread-1 (]: Finished running node test.proyecto_airbyte.unique_my_second_dbt_model_id.57a0f8c493
+[0m15:58:30.669257 [debug] [Thread-1 (]: Began running node model.proyecto_airbyte.obt_usuarios
+[0m15:58:30.669947 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.proyecto_airbyte.unique_my_second_dbt_model_id.57a0f8c493, now model.proyecto_airbyte.obt_usuarios)
+[0m15:58:30.670490 [debug] [Thread-1 (]: Began compiling node model.proyecto_airbyte.obt_usuarios
+[0m15:58:30.673121 [debug] [Thread-1 (]: Writing injected SQL for node "model.proyecto_airbyte.obt_usuarios"
+[0m15:58:30.674540 [debug] [Thread-1 (]: Began executing node model.proyecto_airbyte.obt_usuarios
+[0m15:58:30.675296 [debug] [Thread-1 (]: Finished running node model.proyecto_airbyte.obt_usuarios
+[0m15:58:30.677125 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:58:30.677656 [debug] [MainThread]: Connection 'list_dev_main' was properly closed.
+[0m15:58:30.677936 [debug] [MainThread]: Connection 'model.proyecto_airbyte.obt_usuarios' was properly closed.
+[0m15:58:30.679671 [debug] [MainThread]: Command end result
+[0m15:58:30.800190 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\casa\dbt-env\proyecto_airbyte\target\manifest.json
+[0m15:58:30.802954 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\casa\dbt-env\proyecto_airbyte\target\semantic_manifest.json
+[0m15:58:30.815248 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\casa\dbt-env\proyecto_airbyte\target\run_results.json
+[0m15:58:30.824410 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m15:58:30.824794 [info ] [MainThread]: Building catalog
+[0m15:58:30.839898 [debug] [ThreadPool]: Acquiring new duckdb connection 'dev.information_schema'
+[0m15:58:30.846244 [debug] [ThreadPool]: Using duckdb connection "dev.information_schema"
+[0m15:58:30.846647 [debug] [ThreadPool]: On dev.information_schema: BEGIN
+[0m15:58:30.846894 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:58:30.848489 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:58:30.849037 [debug] [ThreadPool]: Using duckdb connection "dev.information_schema"
+[0m15:58:30.849407 [debug] [ThreadPool]: On dev.information_schema: /* {"app": "dbt", "dbt_version": "1.11.6", "profile_name": "proyecto_airbyte", "target_name": "dev", "connection_name": "dev.information_schema"} */
+with relations AS (
+      select
+        t.table_name
+        , t.database_name
+        , t.schema_name
+        , 'BASE TABLE' as table_type
+        , t.comment as table_comment
+      from duckdb_tables() t
+      WHERE t.database_name = 'dev'
+      UNION ALL
+      SELECT v.view_name as table_name
+      , v.database_name
+      , v.schema_name
+      , 'VIEW' as table_type
+      , v.comment as table_comment
+      from duckdb_views() v
+      WHERE v.database_name = 'dev'
+    )
+    select
+        'dev' as table_database,
+        r.schema_name as table_schema,
+        r.table_name,
+        r.table_type,
+        r.table_comment,
+        c.column_name,
+        c.column_index as column_index,
+        c.data_type as column_type,
+        c.comment as column_comment,
+        NULL as table_owner
+    FROM relations r JOIN duckdb_columns() c ON r.schema_name = c.schema_name AND r.table_name = c.table_name
+    WHERE (upper(r.schema_name) = upper('main'))
+    ORDER BY
+        r.schema_name,
+        r.table_name,
+        c.column_index
+[0m15:58:30.877513 [debug] [ThreadPool]: SQL status: OK in 0.028 seconds
+[0m15:58:30.881311 [debug] [ThreadPool]: On dev.information_schema: ROLLBACK
+[0m15:58:30.882165 [debug] [ThreadPool]: Failed to rollback 'dev.information_schema'
+[0m15:58:30.882578 [debug] [ThreadPool]: On dev.information_schema: Close
+[0m15:58:30.901207 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\Users\casa\dbt-env\proyecto_airbyte\target\catalog.json
+[0m15:58:30.985093 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\casa\dbt-env\proyecto_airbyte\target\manifest.json
+[0m15:58:30.987876 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\casa\dbt-env\proyecto_airbyte\target\semantic_manifest.json
+[0m15:58:30.988298 [info ] [MainThread]: Catalog written to C:\Users\casa\dbt-env\proyecto_airbyte\target\catalog.json
+[0m15:58:30.989399 [debug] [MainThread]: Command `dbt docs generate` succeeded at 15:58:30.989198 after 1.65 seconds
+[0m15:58:30.989782 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m15:58:30.990025 [debug] [MainThread]: Connection 'dev.information_schema' was properly closed.
+[0m15:58:30.990314 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A3585CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A51A9440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158A51A9C80>]}
+[0m15:58:30.990663 [debug] [MainThread]: Flushing usage events
+[0m15:58:32.016650 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:58:51.775767 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012CF30ACC20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012CF41E3ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012CF41E3B10>]}
+
+
+============================== 15:58:51.780104 | ab27e427-1228-4f08-885f-83c632259dd1 ==============================
+[0m15:58:51.780104 [info ] [MainThread]: Running with dbt=1.11.6
+[0m15:58:51.781145 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\casa\\.dbt', 'invocation_command': 'dbt docs serve', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\casa\\dbt-env\\proyecto_airbyte\\logs'}
+[0m15:58:52.089658 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ab27e427-1228-4f08-885f-83c632259dd1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012CF3525940>]}
+[0m15:58:52.181422 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ab27e427-1228-4f08-885f-83c632259dd1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012CF52C59D0>]}
